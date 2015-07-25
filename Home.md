@@ -1,1 +1,1 @@
-Welcome to the deodex_lollipop_linux wiki!
+Welcome to the Deodex Lollipop for Linux wiki!
